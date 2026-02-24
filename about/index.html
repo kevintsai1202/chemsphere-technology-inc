@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Chemsphere Technology Inc.</title>
+    <meta name="description"
+        content="Overview and Milestones of Chemsphere Technology Inc., a professional chemistry player in Taiwan.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#2563eb', // blue-600
+                        primaryHover: '#1d4ed8', // blue-700
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom CSS -->
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .page-header-bg {
+            background-color: #0f172a;
+            background-image: radial-gradient(at 80% 0%, hsla(217, 100%, 70%, 0.15) 0px, transparent 50%),
+                radial-gradient(at 0% 50%, hsla(199, 100%, 53%, 0.1) 0px, transparent 50%);
+        }
+
+        .milestone-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .milestone-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-slate-50 text-slate-900 antialiased selection:bg-primary selection:text-white flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed top-4 left-4 right-4 z-50 glass rounded-2xl shadow-sm px-6 py-4 flex items-center justify-between mx-auto max-w-7xl transition-all duration-300"
+        id="navbar">
+        <a href="../index.html"
+            class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg">
+            <img src="../images/logo.png" alt="Chemsphere Logo"
+                class="h-10 w-auto group-hover:opacity-90 transition-opacity">
+            <div class="flex flex-col hidden sm:flex">
+                <span class="font-bold text-lg tracking-tight text-slate-900 leading-tight">CHEMSPHERE</span>
+                <span class="text-xs font-medium text-slate-500 tracking-wider">TECHNOLOGY INC.</span>
+            </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center gap-8">
+            <a href="index.html"
+                class="text-sm font-bold text-primary transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded px-2 py-1 border-b-2 border-primary">ABOUT
+                US</a>
+            <a href="../products/index.html"
+                class="text-sm font-medium text-slate-600 hover:text-primary transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded px-2 py-1">PRODUCT
+                / SERVICE</a>
+            <a href="../news/index.html"
+                class="text-sm font-medium text-slate-600 hover:text-primary transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded px-2 py-1">HOT
+                NEWS</a>
+            <a href="../contact/index.html"
+                class="bg-primary hover:bg-primaryHover text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-all shadow-sm hover:shadow-md focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">Contact
+                Us</a>
+        </div>
+
+        <!-- Mobile Toggle -->
+        <button class="md:hidden p-2 text-slate-600 hover:text-slate-900 focus:outline-none" aria-label="Toggle menu">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="pt-32 pb-16 md:pt-40 md:pb-24 page-header-bg">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-blue-200 mb-6 backdrop-blur-md">
+                <i data-lucide="building-2" class="w-4 h-4"></i>
+                <span class="text-xs font-bold uppercase tracking-widest">Company Profile</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4">About Us</h1>
+            <p class="text-lg text-slate-300 max-w-2xl mx-auto font-light">
+                Discover our journey in connecting Taiwan's chemical excellence with the global market.
+            </p>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="bg-white border-b border-slate-200 sticky top-0 z-40">
+        <div
+            class="max-w-7xl mx-auto px-6 py-4 flex items-center gap-2 text-sm text-slate-500 overflow-x-auto whitespace-nowrap">
+            <a href="../index.html"
+                class="hover:text-primary transition-colors flex items-center gap-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+                <i data-lucide="home" class="w-4 h-4"></i> Home
+            </a>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300"></i>
+            <span class="font-medium text-slate-900">Profile</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl mx-auto px-6 py-16 w-full">
+        <div class="grid lg:grid-cols-12 gap-12">
+            <!-- Sidebar Navigation -->
+            <aside class="lg:col-span-3">
+                <nav class="sticky top-24 space-y-1">
+                    <a href="index.html"
+                        class="block px-4 py-3 rounded-lg bg-blue-50 text-primary font-semibold border-l-4 border-primary transition-all">
+                        Company Profile
+                    </a>
+                    <a href="corporation.html"
+                        class="block px-4 py-3 rounded-lg text-slate-600 hover:bg-slate-100 hover:text-slate-900 font-medium border-l-4 border-transparent hover:border-slate-300 transition-all">
+                        Corporation Info
+                    </a>
+                    <a href="../contact/index.html"
+                        class="block px-4 py-3 rounded-lg text-slate-600 hover:bg-slate-100 hover:text-slate-900 font-medium border-l-4 border-transparent hover:border-slate-300 transition-all">
+                        Contact Us
+                    </a>
+                </nav>
+            </aside>
+
+            <!-- Content Area -->
+            <div class="lg:col-span-9 space-y-16">
+                <!-- Overview Section -->
+                <section>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                        <i data-lucide="bookmark" class="w-6 h-6 text-primary"></i>
+                        Overview
+                    </h2>
+                    <div
+                        class="prose prose-slate prose-lg max-w-none text-slate-600 leading-relaxed bg-white p-8 md:p-10 rounded-3xl border border-slate-100 shadow-sm">
+                        <p
+                            class="first-letter:text-5xl first-letter:font-bold first-letter:text-slate-900 first-letter:mr-3 first-letter:float-left">
+                            Chemsphere Technology Inc. is a professional chemistry player in Taiwan. We specialize in
+                            specialty and fine chemicals. Our customers spread to the electronics industry, the
+                            pharmaceutical industry, the biotech industry, and the chemical industry.
+                        </p>
+                        <p class="mt-6">
+                            We have partnerships with many R&D centers in Asia and Europe, such as <strong
+                                class="text-slate-900">Korea, China, India, and Germany</strong>. We certainly offer a
+                            large library of compounds and also provide custom chemical synthesis. We are keeping
+                            exploring our business all around the world.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Milestones Section -->
+                <section>
+                    <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                        <i data-lucide="flag" class="w-6 h-6 text-primary"></i>
+                        Milestones
+                    </h2>
+                    <div class="bg-white p-2 rounded-3xl border border-slate-100 shadow-sm overflow-hidden bg-slate-50">
+                        <img src="http://www.chemsphere.com.tw/201765c0383363583a79f94e887ec017.png"
+                            alt="Company Milestones" class="w-full h-auto rounded-2xl mix-blend-multiply"
+                            loading="lazy">
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Call to Action -->
+    <section class="bg-blue-50 py-16 border-y border-blue-100">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-2xl font-bold text-slate-900 mb-4">Looking for custom chemical synthesis?</h2>
+            <p class="text-slate-600 mb-8">Reach out to our professional team to discuss your specific requirements and
+                explore our global partnerships.</p>
+            <a href="../contact/index.html"
+                class="inline-flex items-center gap-2 bg-primary hover:bg-primaryHover text-white px-6 py-3 rounded-xl font-semibold shadow-md hover:shadow-lg transition-all focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+                <i data-lucide="mail" class="w-5 h-5"></i> Contact Our Team
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-4">
+                <img src="../images/logo.png" alt="Chemsphere"
+                    class="h-8 grayscale opacity-70">
+                <div class="text-sm border-l border-slate-800 pl-4 py-1">
+                    &copy; 2024 Chemsphere Technology Inc.<br>All rights reserved.
+                </div>
+            </div>
+            <div class="flex items-center gap-6 text-sm">
+                <a href="../hots.xml" class="hover:text-blue-400 transition-colors flex items-center gap-1"><i
+                        data-lucide="rss" class="w-4 h-4"></i> RSS</a>
+                <a href="https://www.facebook.com/Chemspehere/" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-blue-500 transition-colors bg-white/5 p-2 rounded-full"><i data-lucide="facebook"
+                        class="w-4 h-4"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Icons & Scroll Script -->
+    <script>
+        lucide.createIcons();
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md', 'backdrop-blur-xl', 'bg-white/95');
+                nav.classList.remove('shadow-sm', 'bg-white/85');
+            } else {
+                nav.classList.add('shadow-sm', 'bg-white/85');
+                nav.classList.remove('shadow-md', 'backdrop-blur-xl', 'bg-white/95');
+            }
+        });
+    </script>
+</body>
+
+</html>

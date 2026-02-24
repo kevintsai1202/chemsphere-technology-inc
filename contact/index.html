@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Chemsphere Technology Inc.</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter', 'sans-serif'] }, colors: { primary: '#2563eb', primaryHover: '#1d4ed8' } } } }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .page-header-bg {
+            background-color: #0f172a;
+            background-image: radial-gradient(at 80% 0%, hsla(217, 100%, 70%, 0.15) 0px, transparent 50%), radial-gradient(at 0% 50%, hsla(199, 100%, 53%, 0.1) 0px, transparent 50%);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-slate-50 text-slate-900 antialiased selection:bg-primary selection:text-white flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed top-4 left-4 right-4 z-50 glass rounded-2xl shadow-sm px-6 py-4 flex items-center justify-between mx-auto max-w-7xl transition-all duration-300"
+        id="navbar">
+        <a href="../index.html" class="flex items-center gap-3 group">
+            <img src="../images/logo.png" alt="Chemsphere Logo"
+                class="h-10 w-auto group-hover:opacity-90 transition-opacity">
+            <div class="flex flex-col hidden sm:flex">
+                <span class="font-bold text-lg tracking-tight text-slate-900 leading-tight">CHEMSPHERE</span>
+                <span class="text-xs font-medium text-slate-500 tracking-wider">TECHNOLOGY INC.</span>
+            </div>
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+            <a href="../about/index.html" class="text-sm font-bold text-primary border-b-2 border-primary">ABOUT US</a>
+            <a href="../products/index.html" class="text-sm font-medium text-slate-600 hover:text-primary">PRODUCT / SERVICE</a>
+            <a href="../news/index.html" class="text-sm font-medium text-slate-600 hover:text-primary">HOT NEWS</a>
+            <a href="../index.html"
+                class="bg-primary hover:bg-primaryHover text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-all shadow-sm">Contact
+                Us</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="pt-32 pb-16 md:pt-40 md:pb-24 page-header-bg">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-blue-200 mb-6 backdrop-blur-md">
+                <i data-lucide="mail-open" class="w-4 h-4"></i><span
+                    class="text-xs font-bold uppercase tracking-widest">Get In Touch</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4">Contact Us</h1>
+        </div>
+    </header>
+
+    <!-- Main -->
+    <main class="flex-1 max-w-7xl mx-auto px-6 py-16 w-full">
+        <div class="grid lg:grid-cols-12 gap-12">
+            <!-- Sidebar -->
+            <aside class="lg:col-span-3">
+                <nav class="sticky top-24 space-y-1">
+                    <a href="../about/index.html"
+                        class="block px-4 py-3 rounded-lg text-slate-600 hover:bg-slate-100 font-medium transition-all border-l-4 border-transparent">Company
+                        Profile</a>
+                    <a href="../about/corporation.html"
+                        class="block px-4 py-3 rounded-lg text-slate-600 hover:bg-slate-100 font-medium transition-all border-l-4 border-transparent">Corporation
+                        Info</a>
+                    <a href="../index.html"
+                        class="block px-4 py-3 rounded-lg bg-blue-50 text-primary font-semibold border-l-4 border-primary transition-all">Contact
+                        Us</a>
+                </nav>
+            </aside>
+
+            <!-- Content -->
+            <div class="lg:col-span-9 space-y-8">
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Contact Info -->
+                    <div
+                        class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <h2 class="text-2xl font-bold text-slate-900 mb-6">Headquarters</h2>
+                            <ul class="space-y-6">
+                                <li class="flex items-start gap-4">
+                                    <div class="mt-1 bg-blue-50 p-2 rounded-lg text-primary"><i data-lucide="map-pin"
+                                            class="w-5 h-5"></i></div>
+                                    <div>
+                                        <div class="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-1">
+                                            Address</div>
+                                        <a href="https://maps.google.com.tw/maps?hl=en&q=2F%2C+No.+716%2C+Sec.+5%2C+Zhongshan+N.+Rd.%2C+Shilin+Dist.%2C+Taipei+City+111008%2C+Taiwan&z=18"
+                                            target="_blank"
+                                            class="text-slate-900 hover:text-primary transition-colors leading-relaxed block font-medium">
+                                            2F, No. 716, Sec. 5, Zhongshan N. Rd.<br>Shilin Dist., Taipei City 111008,
+                                            Taiwan
+                                        </a>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-4">
+                                    <div class="mt-1 bg-blue-50 p-2 rounded-lg text-primary"><i data-lucide="phone"
+                                            class="w-5 h-5"></i></div>
+                                    <div>
+                                        <div class="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-1">
+                                            Phone</div>
+                                        <a href="tel:+886-2-2506-8881"
+                                            class="text-slate-900 hover:text-primary transition-colors font-medium">+886-2-2506-8881</a>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-4">
+                                    <div class="mt-1 bg-slate-50 p-2 rounded-lg text-slate-500"><i data-lucide="printer"
+                                            class="w-5 h-5"></i></div>
+                                    <div>
+                                        <div class="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-1">
+                                            Fax</div>
+                                        <span class="text-slate-900 font-medium">+886-2-2506-9003</span>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-4">
+                                    <div class="mt-1 bg-blue-50 p-2 rounded-lg text-primary"><i data-lucide="mail"
+                                            class="w-5 h-5"></i></div>
+                                    <div>
+                                        <div class="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-1">
+                                            Email</div>
+                                        <a href="mailto:service@chemsphere.com.tw"
+                                            class="text-slate-900 hover:text-primary transition-colors font-medium">service@chemsphere.com.tw</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form (Placeholder) -->
+                    <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm">
+                        <h2 class="text-2xl font-bold text-slate-900 mb-6">Send a Message</h2>
+                        <form class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">Your Name *</label>
+                                <input type="text"
+                                    class="w-full bg-slate-50 border border-slate-200 px-4 py-2.5 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-1">Phone</label>
+                                    <input type="tel"
+                                        class="w-full bg-slate-50 border border-slate-200 px-4 py-2.5 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-slate-700 mb-1">Mobile</label>
+                                    <input type="tel"
+                                        class="w-full bg-slate-50 border border-slate-200 px-4 py-2.5 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">Your E-mail *</label>
+                                <input type="email"
+                                    class="w-full bg-slate-50 border border-slate-200 px-4 py-2.5 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">Question or Suggestion
+                                    *</label>
+                                <textarea rows="4"
+                                    class="w-full bg-slate-50 border border-slate-200 px-4 py-2.5 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all resize-none"></textarea>
+                            </div>
+                            <button type="button"
+                                class="w-full bg-primary hover:bg-primaryHover text-white font-semibold py-3 px-6 rounded-xl transition-all shadow-sm focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 mt-2">
+                                Submit Form
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Google Map Placeholder -->
+                <div
+                    class="bg-slate-100 rounded-3xl h-64 border border-slate-200 flex items-center justify-center overflow-hidden">
+                    <img src="http://www.chemsphere.com.tw/corp_map_en.png?v=1703050357" alt="Map Location"
+                        class="w-full h-full object-cover opacity-80"
+                        onerror="this.src='https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-4">
+                <img src="../images/logo.png" alt="Chemsphere"
+                    class="h-8 grayscale opacity-70">
+                <div class="text-sm border-l border-slate-800 pl-4 py-1">
+                    &copy; 2024 Chemsphere Technology Inc.<br>All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md', 'bg-white/95');
+                nav.classList.remove('shadow-sm', 'bg-white/85');
+            } else {
+                nav.classList.add('shadow-sm', 'bg-white/85');
+                nav.classList.remove('shadow-md', 'bg-white/95');
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot News & Exhibitions | Chemsphere Technology Inc.</title>
+    <meta name="description"
+        content="Stay updated with the latest news and upcoming global exhibitions of Chemsphere Technology Inc.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#2563eb', // blue-600
+                        primaryHover: '#1d4ed8', // blue-700
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom CSS -->
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .page-header-bg {
+            background-color: #0f172a;
+            background-image: radial-gradient(at 100% 100%, hsla(217, 100%, 70%, 0.15) 0px, transparent 50%),
+                radial-gradient(at 0% 0%, hsla(199, 100%, 53%, 0.1) 0px, transparent 50%);
+        }
+
+        .news-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .news-card:hover {
+            transform: translateX(4px);
+            border-color: #cbd5e1;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-slate-50 text-slate-900 antialiased selection:bg-primary selection:text-white flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed top-4 left-4 right-4 z-50 glass rounded-2xl shadow-sm px-6 py-4 flex items-center justify-between mx-auto max-w-7xl transition-all duration-300"
+        id="navbar">
+        <a href="../index.html"
+            class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg">
+            <img src="../images/logo.png" alt="Chemsphere Logo"
+                class="h-10 w-auto group-hover:opacity-90 transition-opacity">
+            <div class="flex flex-col hidden sm:flex">
+                <span class="font-bold text-lg tracking-tight text-slate-900 leading-tight">CHEMSPHERE</span>
+                <span class="text-xs font-medium text-slate-500 tracking-wider">TECHNOLOGY INC.</span>
+            </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center gap-8">
+            <a href="../about/index.html"
+                class="text-sm font-medium text-slate-600 hover:text-primary transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded px-2 py-1">ABOUT
+                US</a>
+            <a href="../products/index.html"
+                class="text-sm font-medium text-slate-600 hover:text-primary transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded px-2 py-1">PRODUCT
+                / SERVICE</a>
+            <a href="index.html"
+                class="text-sm font-bold text-primary transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded px-2 py-1 border-b-2 border-primary">HOT
+                NEWS</a>
+            <a href="../contact/index.html"
+                class="bg-primary hover:bg-primaryHover text-white px-5 py-2.5 rounded-xl text-sm font-semibold transition-all shadow-sm hover:shadow-md focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">Contact
+                Us</a>
+        </div>
+
+        <!-- Mobile Toggle -->
+        <button class="md:hidden p-2 text-slate-600 hover:text-slate-900 focus:outline-none" aria-label="Toggle menu">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="pt-32 pb-16 md:pt-40 md:pb-24 page-header-bg">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-blue-200 mb-6 backdrop-blur-md">
+                <i data-lucide="bell" class="w-4 h-4"></i>
+                <span class="text-xs font-bold uppercase tracking-widest">Industry Updates</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-white tracking-tight mb-4">Hot News</h1>
+            <p class="text-lg text-slate-300 max-w-2xl mx-auto font-light">
+                Discover our latest achievements, announcements, and upcoming global exhibitions.
+            </p>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="bg-white border-b border-slate-200 sticky top-0 z-40">
+        <div
+            class="max-w-7xl mx-auto px-6 py-4 flex items-center gap-2 text-sm text-slate-500 overflow-x-auto whitespace-nowrap">
+            <a href="../index.html"
+                class="hover:text-primary transition-colors flex items-center gap-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+                <i data-lucide="home" class="w-4 h-4"></i> Home
+            </a>
+            <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300"></i>
+            <span class="font-medium text-slate-900">HOT NEWS</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl mx-auto px-6 py-16 w-full">
+        <div class="flex flex-col md:flex-row gap-12">
+
+            <!-- Timeline Content -->
+            <div class="flex-1 w-full max-w-4xl">
+
+                <!-- Filter Tabs -->
+                <div class="flex gap-4 mb-10 border-b border-slate-200 pb-px overflow-x-auto whitespace-nowrap">
+                    <a href="index.html"
+                        class="text-primary font-semibold border-b-2 border-primary pb-3 px-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-t">All
+                        News</a>
+                    <a href="cg70578.html"
+                        class="text-slate-500 hover:text-slate-800 font-medium pb-3 px-2 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-t">Upcoming
+                        Event</a>
+                    <a href="cg85122.html"
+                        class="text-slate-500 hover:text-slate-800 font-medium pb-3 px-2 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-t">Exhibition</a>
+                </div>
+
+                <div class="space-y-6">
+
+                    <!-- News Item: CPHI 2023 -->
+                    <a href="471961.html"
+                        class="news-card block bg-white border border-slate-200 rounded-3xl p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6 group focus:outline-none focus:ring-2 focus:ring-primary">
+                        <div
+                            class="shrink-0 flex flex-col justify-center items-center bg-blue-50 text-primary rounded-2xl w-20 h-20 md:w-24 md:h-24">
+                            <span class="text-xs font-bold uppercase tracking-wider mb-1">SEP</span>
+                            <span class="text-2xl md:text-3xl font-extrabold leading-none">25</span>
+                            <span class="text-xs font-medium text-slate-500 mt-1">2023</span>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center gap-3 mb-2">
+                                <span
+                                    class="text-xs font-bold bg-indigo-100 text-indigo-700 px-2.5 py-1 rounded-md tracking-wide uppercase">Exhibition</span>
+                            </div>
+                            <h3
+                                class="text-xl md:text-2xl font-bold text-slate-900 mb-2 group-hover:text-primary transition-colors">
+                                CPHI Worldwide 2023.</h3>
+                            <p class="text-slate-600 leading-relaxed line-clamp-2">
+                                See You at Our Booths #7M50 CPHI Worldwide 2023. Dates: 24-26.10.2023
+                            </p>
+                        </div>
+                        <div
+                            class="hidden md:flex shrink-0 w-12 h-12 rounded-full border border-slate-200 items-center justify-center group-hover:bg-primary group-hover:border-primary group-hover:text-white text-slate-400 transition-all">
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </div>
+                    </a>
+
+                    <!-- News Item: CPHI 2022 -->
+                    <a href="471963.html"
+                        class="news-card block bg-white border border-slate-200 rounded-3xl p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6 group focus:outline-none focus:ring-2 focus:ring-primary">
+                        <div
+                            class="shrink-0 flex flex-col justify-center items-center bg-slate-50 text-slate-500 rounded-2xl w-20 h-20 md:w-24 md:h-24">
+                            <span class="text-xs font-bold uppercase tracking-wider mb-1">SEP</span>
+                            <span class="text-2xl md:text-3xl font-extrabold leading-none text-slate-700">25</span>
+                            <span class="text-xs font-medium text-slate-400 mt-1">2023</span>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center gap-3 mb-2">
+                                <span
+                                    class="text-xs font-bold bg-blue-100 text-blue-700 px-2.5 py-1 rounded-md tracking-wide uppercase">Upcoming
+                                    Event</span>
+                            </div>
+                            <h3
+                                class="text-xl md:text-2xl font-bold text-slate-900 mb-2 group-hover:text-primary transition-colors">
+                                CPHI Worldwide 2022</h3>
+                            <p class="text-slate-600 leading-relaxed line-clamp-2">
+                                CPHI Worldwide 2022 #121 B1 10
+                            </p>
+                        </div>
+                        <div
+                            class="hidden md:flex shrink-0 w-12 h-12 rounded-full border border-slate-200 items-center justify-center group-hover:bg-primary group-hover:border-primary group-hover:text-white text-slate-400 transition-all">
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="w-full md:w-80 shrink-0 space-y-8">
+                <!-- Subscribe Box -->
+                <div class="bg-blue-600 p-8 rounded-3xl text-white shadow-lg shadow-blue-900/10">
+                    <i data-lucide="mail-plus" class="w-8 h-8 text-blue-200 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Stay Updated</h3>
+                    <p class="text-blue-100 text-sm mb-6">Subscribe to our XML feeds to receive the latest updates
+                        immediately.</p>
+                    <div class="space-y-3">
+                        <a href="../hots.xml"
+                            class="flex items-center gap-3 bg-white/10 hover:bg-white/20 border border-white/20 p-3 rounded-xl transition-colors font-medium text-sm focus:outline-none focus:ring-2 focus:ring-white">
+                            <i data-lucide="newspaper" class="w-4 h-4 text-blue-200"></i> Latest News Feed
+                        </a>
+                        <a href="../products.xml"
+                            class="flex items-center gap-3 bg-white/10 hover:bg-white/20 border border-white/20 p-3 rounded-xl transition-colors font-medium text-sm focus:outline-none focus:ring-2 focus:ring-white">
+                            <i data-lucide="box" class="w-4 h-4 text-blue-200"></i> Merchandise Feed
+                        </a>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 mt-auto border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-4">
+                <img src="../images/logo.png" alt="Chemsphere"
+                    class="h-8 grayscale opacity-70">
+                <div class="text-sm border-l border-slate-800 pl-4 py-1">
+                    &copy; 2024 Chemsphere Technology Inc.<br>All rights reserved.
+                </div>
+            </div>
+            <div class="flex items-center gap-6 text-sm">
+                <a href="../hots.xml" class="hover:text-blue-400 transition-colors flex items-center gap-1"><i
+                        data-lucide="rss" class="w-4 h-4"></i> RSS</a>
+                <a href="https://www.facebook.com/Chemspehere/" target="_blank" rel="noopener noreferrer"
+                    class="hover:text-blue-500 transition-colors bg-white/5 p-2 rounded-full"><i data-lucide="facebook"
+                        class="w-4 h-4"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Icons & Scroll Script -->
+    <script>
+        lucide.createIcons();
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md', 'backdrop-blur-xl', 'bg-white/95');
+                nav.classList.remove('shadow-sm', 'bg-white/85');
+            } else {
+                nav.classList.add('shadow-sm', 'bg-white/85');
+                nav.classList.remove('shadow-md', 'backdrop-blur-xl', 'bg-white/95');
+            }
+        });
+    </script>
+</body>
+
+</html>
